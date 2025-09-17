@@ -27,7 +27,7 @@ namespace First_Project.Models
         public string Description { get; set; }
         public Customer customer { get; set; }
         public DateTime createAt { get; set; }
-        public void getBell()
+        public void getBill()
         {
             double total = 0;
             CustomerType type = customer.type;

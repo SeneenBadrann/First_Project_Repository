@@ -66,7 +66,6 @@ namespace First_Project.Services
             if (product != null)
             {
                 product.Quantity -= quantity;
-                Console.WriteLine(product.Quantity);
             }
             else
             {

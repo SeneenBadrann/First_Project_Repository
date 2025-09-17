@@ -81,7 +81,7 @@ namespace First_Project
                         break;
 
                     case "8":
-                        order.getBell();
+                        order.getBill();
                         break; ;
 
                     case "9":
